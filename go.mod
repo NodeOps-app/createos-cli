@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	atomicgo.dev/keyboard v0.2.10
-	github.com/charmbracelet/bubbletea v1.3.10
+	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/charmbracelet/lipgloss v1.1.0
 	github.com/go-resty/resty/v2 v2.17.2
 	github.com/joho/godotenv v1.5.1
