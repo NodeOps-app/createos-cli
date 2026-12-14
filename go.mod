@@ -11,7 +11,7 @@ require (
 	github.com/pterm/pterm v0.12.84
 	github.com/urfave/cli/v2 v2.27.7
 	golang.org/x/crypto v0.59.0
-	golang.org/x/mod v0.43.0
+	golang.org/x/mod v0.44.0
 	golang.org/x/term v0.48.0
 )
 
